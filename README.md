@@ -34,7 +34,7 @@ I am open to collaborating on AI/ML, LLM systems, and open-source projects. Feel
 
 <br clear="right" />
 
-## 🛠️ Languages and Tools
+## <strong><u>🛠️ Languages and Tools</u></strong>
 
 ### 👨‍💻 Programming Languages
 
