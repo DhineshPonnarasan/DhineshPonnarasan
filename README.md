@@ -33,7 +33,6 @@ My interests center on PyTorch internals, distributed machine learning, and LLM 
 I am open to collaborating on AI/ML, LLM systems, and open-source projects. Feel free to reach out through LinkedIn or email.
 
 <br clear="right" />
-
 ## <strong><u>🛠️ Languages and Tools</u></strong>
 
 ### 👨‍💻 Programming Languages
@@ -139,27 +138,16 @@ I am open to collaborating on AI/ML, LLM systems, and open-source projects. Feel
 
 ## 📚 Research & Publications
 
-### 2025
-
 1. Real-Time Anomaly Detection Using Snort and Machine Learning: A Data Analytics Approach for Network Security<br/>
    <sub>IEEE – iTech SECOM 2025</sub>
-
 2. Reinforcement Learning for Autonomous Lunar Landing: A Comparative Analysis of Algorithm Performance<br/>
    <sub>IEEE – iTech SECOM 2025</sub>
-
 3. Design and Development of Wireless Power Transfer Based Charger for Eskate Scooter<br/>
    <sub>IEEE – iTech SECOM 2025</sub>
-
 4. Unsupervised Anomaly Detection for Network Intrusion Using Deep Autoencoders and Statistical Modeling<br/>
    <sub>IEEE – ICNGCS 2025</sub>
-
-### 2024
-
 5. Collaborative Search With Knowledge Sharing and Summarization<br/>
    <sub>IEEE – 4th International Conference on Sustainable Expert Systems (ICSES 2024)</sub>
-
-### 2023
-
 6. Image to Audio Conversion to Aid Visually Impaired People Using CNN<br/>
    <sub>IEEE – 4th International Conference on Electronics and Sustainable Communication Systems (ICESC 2023)</sub>
 
