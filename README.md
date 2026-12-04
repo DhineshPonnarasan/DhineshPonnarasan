@@ -33,6 +33,7 @@ My interests center on PyTorch internals, distributed machine learning, and LLM 
 I am open to collaborating on AI/ML, LLM systems, and open-source projects. Feel free to reach out through LinkedIn or email.
 
 <br clear="right" />
+
 ## <strong><u>🛠️ Languages and Tools</u></strong>
 
 ### 👨‍💻 Programming Languages
