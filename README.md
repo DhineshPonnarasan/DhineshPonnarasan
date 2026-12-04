@@ -1,291 +1,135 @@
-<p align="center"> 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:006400&height=200&section=header&text=Dhinesh%20Ponnarasan&fontSize=40&fontColor=ffffff"/> 
-</p> 
- 
-<h1 align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=700&color=00C853&center=true&vCenter=true&width=700&lines=Hello+World%21+I'm+Dhinesh+Ponnarasan;Software+Developer;AI%2FML+Engineer;Applications+Developer;Research+Publisher;Open+Source+Contributor"/>
-</h1>  
- 
-<p align="center"> 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:006400&height=200&section=header&text=Building%20Intelligent%20Systems&fontSize=36&fontColor=ffffff" />
+</p><h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=700&color=00C853&center=true&vCenter=true&width=850&lines=%F0%9F%91%8B+Hello+World%21+I%27m+Dhinesh+Ponnarasan;Software+Developer;AI%2FML+Engineer;Applications+Developer;Research+Publisher;Open+Source+Contributor" />
+</h1><p align="center">
+  <a href="https://dhineshponnarasan.com/"><img src="https://img.shields.io/badge/Portfolio-00B8FF?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+  <a href="mailto:dhineshponnarasan@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/DhineshPonnarasan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/dhinesh-s-p/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=O5o69CgAAAAJ&sortby=pubdate"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/Dhinesh_Ponnarasan/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+</p>👨‍💻 About Me
+<img align="right" width="280" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" />I'm Dhinesh Ponnarasan, a Software Developer and AI/ML Engineer pursuing my Master's in Information Systems with Applied Data Science at Binghamton University, SUNY.
 
-<a href="https://dhineshponnarasan.com/">
-<img src="https://img.shields.io/badge/Portfolio-00B8FF?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-
-<a href="mailto:dhineshponnarasan@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/DhineshPonnarasan">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/dhinesh-s-p/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=O5o69CgAAAAJ&sortby=pubdate">
-<img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/Dhinesh_Ponnarasan/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-
-## 👨‍💻 About Me
-
-<img align="right" width="300" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
-
-I'm **Dhinesh Ponnarasan**, a Software Developer and **AI/ML Engineer focused on building production-ready intelligent systems and scalable applications**.
-
-I enjoy solving real-world problems using **machine learning, data systems, and backend engineering**, and have experience contributing to **open-source and research-driven projects**.
-
-- 🔭 Currently building **AI-powered applications and full-stack platforms**
-- 🧠 Experienced in **ML pipelines, data processing, and model deployment**
-- 🌱 Learning **advanced system design and scalable AI architectures**
-- 🤝 Open to collaborate on **AI, machine learning, and open-source projects**
-- 💬 Ask me about **Python, Machine Learning, Data Science, and Backend Development**
-- ⚡ Interested in scalable systems, AI-driven applications, and high-impact engineering problems
-
----
-
-# 💻 Tech Stack:
-  <h3>👨‍💻 Programming Languages</h3>
-  <p>
-    <img src="https://img.shields.io/badge/Python-14354C?logo=python&logoColor=white">
-    <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white">
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">
-    <img src="https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white">
-    <img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white">
-    <img src="https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white">
-    <img src="https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white">
-    <img src="https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white">
-  </p>
-
-  <h3>🧠 AI / Data Science</h3>
-  <p>
-    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white">
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white">
-    <img src="https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white">
-    <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white">
-    <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white">
-    <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white">
-    <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white">
-    <img src="https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white">
-  </p>
-
-  <h3>⚙️ Frameworks & Web</h3>
-  <p>
-    <img src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB">
-    <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white">
-    <img src="https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white">
-    <img src="https://img.shields.io/badge/Vue.js-35495e?logo=vuedotjs&logoColor=4FC08D">
-    <img src="https://img.shields.io/badge/Node.js-43853D?logo=node.js&logoColor=white">
-    <img src="https://img.shields.io/badge/Express.js-404d59?logo=express&logoColor=white">
-    <img src="https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white">
-    <img src="https://img.shields.io/badge/FastAPI-005571?logo=fastapi">
-    <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white">
-    <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?logo=tailwind-css&logoColor=white">
-    <img src="https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white">
-  </p>
-
-  <h3>☁️ Cloud & DevOps</h3>
-  <p>
-    <img src="https://img.shields.io/badge/AWS-FF9900?logo=amazon-aws&logoColor=white">
-    <img src="https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white">
-    <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?logo=google-cloud&logoColor=white">
-    <img src="https://img.shields.io/badge/AlibabaCloud-FF6701?logo=alibabacloud&logoColor=white">
-    <img src="https://img.shields.io/badge/Docker-0db7ed?logo=docker&logoColor=white">
-    <img src="https://img.shields.io/badge/Kubernetes-326ce5?logo=kubernetes&logoColor=white">
-    <img src="https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white">
-    <img src="https://img.shields.io/badge/GitHub%20Actions-2671E5?logo=githubactions&logoColor=white">
-  </p>
-
-  <h3>🗄️ Databases</h3>
-  <p>
-    <img src="https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white">
-    <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white">
-    <img src="https://img.shields.io/badge/MongoDB-4ea94b?logo=mongodb&logoColor=white">
-    <img src="https://img.shields.io/badge/Redis-DD0031?logo=redis&logoColor=white">
-    <img src="https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white">
-    <img src="https://img.shields.io/badge/Neo4j-008CC1?logo=neo4j&logoColor=white">
-  </p>
-
-  <h3>🛠️ Tools</h3>
-  <p>
-    <img src="https://img.shields.io/badge/Git-F05033?logo=git&logoColor=white">
-    <img src="https://img.shields.io/badge/GitHub-121011?logo=github&logoColor=white">
-    <img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white">
-    <img src="https://img.shields.io/badge/VS%20Code-0078d7?logo=visual-studio-code&logoColor=white">
-    <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white">
-    <img src="https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white">
-  </p>
-
-</details>
-
----
-
-# 💻 My favorite tools and technologies
-<div style="display: flex; align-items: flex-start; align: center">
+Most of my time goes into building and improving software: developing applications, working with machine learning models, preparing and evaluating datasets, and debugging issues that come up along the way.
+I also spend time exploring how the tools and frameworks I use work under the hood, especially in PyTorch and distributed machine learning. I enjoy learning by building, testing ideas, reading code, and figuring out practical ways to make things work better.
+🛠️ Languages and Tools
+👨‍💻 Programming Languages
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+</p>🧠 AI, Machine Learning & Data Science
+<p align="center">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Scikit-Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
+  <img src="https://img.shields.io/badge/RNN%20%2F%20LSTM-6A1B9A?style=for-the-badge" alt="RNN / LSTM" />
+  <img src="https://img.shields.io/badge/Transformers-7952B3?style=for-the-badge" alt="Transformers" />
+</p>⚡ GPU Computing & Distributed Systems
+<p align="center">
+  <img src="https://img.shields.io/badge/NVIDIA%20CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA CUDA" />
+  <img src="https://img.shields.io/badge/PyTorch%20Distributed-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch Distributed" />
+  <img src="https://img.shields.io/badge/Distributed%20Computing-1565C0?style=for-the-badge" alt="Distributed Computing" />
+  <img src="https://img.shields.io/badge/LLM%20Systems-412991?style=for-the-badge" alt="LLM Systems" />
+</p>⚙️ Frameworks & Application Development
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+</p>☁️ Cloud, DevOps & Infrastructure
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>🗄️ Databases & Data Platforms
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
+</p>🔧 Developer Tools
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
+</p>💻 My Favorite Tools and Technologies
 <table align="center">
-
-<tr>
-<td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" width="65" height="65"/><br>Python
-</td>
-<td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/java-icon.svg" width="65" height="65"/><br>Java
-</td>
-<td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/react-icon.svg" width="65" height="65"/><br>React
-</td>
-<td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/js-icon.svg" width="65" height="65"/><br>JavaScript
-</td>
-<td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="65" height="65"/><br>MySQL
-</td>
-<td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/ts-icon.svg" width="65" height="65"/><br>TypeScript
-</td>
-<td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/aws-icon.svg" width="65" height="65"/><br>AWS
-</td>
-<td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="65" height="65"/><br>C++
-</td>
-<td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/github-icon.svg" width="65" height="65"/><br>GitHub
-</td>
-</tr>
-
-<tr>
-<td align="center" width="96">
-<img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="48"/><br>Git
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=html" width="48"/><br>HTML
-</td>
-<td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/django-icon.svg" width="65"/><br>Django
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=css" width="48"/><br>CSS
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=bootstrap" width="48"/><br>Bootstrap
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=tailwind" width="48"/><br>Tailwind
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=mongodb" width="48"/><br>MongoDB
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=nodejs" width="48"/><br>Node.js
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=vscode" width="48"/><br>VS Code
-</td>
-</tr>
-
-<tr>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=supabase" width="48"/><br>Supabase
-</td>
-<td align="center" width="96">
-<img src="https://skillicons.dev/icons?i=graphql" width="48"/><br>GraphQL
-</td>
-<td align="center" width="96">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="48"/><br>TensorFlow
-</td>
-<td align="center" width="96">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" width="48"/><br>Keras
-</td>
-<td align="center" width="96">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="48"/><br>Computer Vision
-</td>
-<td align="center" width="96">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48"/><br>Docker
-</td>
-<td align="center" width="96">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="48"/><br>Machine Learning
-</td>
-<td align="center" width="96">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/artificialintelligence/artificialintelligence-original.svg" width="48"/><br>AI
-</td>
-</tr>
-
-</table>
-</div>
-
----
-
-## 📊 GitHub Stats
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" /><br/><sub>Python</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="48" height="48" /><br/><sub>PyTorch</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48" height="48" /><br/><sub>Docker</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="48" height="48" /><br/><sub>OpenCV</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="48" height="48" /><br/><sub>TensorFlow</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" /><br/><sub>React</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" /><br/><sub>TypeScript</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="48" height="48" /><br/><sub>FastAPI</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="48" height="48" /><br/><sub>Supabase</sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" height="48" /><br/><sub>GitHub</sub></td>
+  </tr>
+</table>📚 Research & Publications
+2025
+1. Real-Time Anomaly Detection Using Snort and Machine Learning: A Data Analytics Approach for Network Security
+   <sub>IEEE – iTech SECOM 2025</sub>
+2. Reinforcement Learning for Autonomous Lunar Landing: A Comparative Analysis of Algorithm Performance
+   <sub>IEEE – iTech SECOM 2025</sub>
+3. Design and Development of Wireless Power Transfer Based Charger for Eskate Scooter
+   <sub>IEEE – iTech SECOM 2025</sub>
+4. Unsupervised Anomaly Detection for Network Intrusion Using Deep Autoencoders and Statistical Modeling
+   <sub>IEEE – ICNGCS 2025</sub>
+2024
+5. Collaborative Search With Knowledge Sharing and Summarization
+   <sub>IEEE – 4th International Conference on Sustainable Expert Systems (ICSES 2024)</sub>
+2023
+6. Image to Audio Conversion to Aid Visually Impaired People Using CNN
+   <sub>IEEE – 4th International Conference on Electronics and Sustainable Communication Systems (ICESC 2023)</sub>
+<p align="center">
+  <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=O5o69CgAAAAJ&sortby=pubdate">
+    <img src="https://img.shields.io/badge/View%20All%20Publications%20on%20Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
+  </a>
+</p>📊 GitHub Stats
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DhineshPonnarasan&show_icons=true&theme=dark&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhineshPonnarasan&layout=compact&theme=dark&hide_border=true" />
+</p>✍️ Quote for the Day!
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+</p><p align="center">
+  <img src="https://visitcount.itsvg.in/api?id=DhineshPonnarasan&icon=0&color=0" />
+</p>🐍 GitHub Contribution Snake
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhineshPonnarasan&layout=compact&theme=dark&hide_border=true"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DhineshPonnarasan/DhineshPonnarasan/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/DhineshPonnarasan/DhineshPonnarasan/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:006400&height=120&section=footer" />
+</p><p align="center">
+  <b>Built and maintained by Dhinesh Ponnarasan</b>
 </p>
-
----
-
-### ✍️ Quote for the Day!
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-[![](https://visitcount.itsvg.in/api?id=DhineshPonnarasan&icon=0&color=0)](https://visitcount.itsvg.in)
-
----
-
-## Languages and Tools  
-<div align="center">  
-
-<!-- Languages -->
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp" />
-
-<!-- AI / ML -->
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-
-<!-- Backend -->
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi" />
-
-<!-- Frontend -->
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
-
-<!-- Databases -->
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
-
-<!-- Cloud & DevOps -->
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions" />
-
-<!-- Tools -->
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-
-</div>
-
----
-
-## 🐍 GitHub Contribution Snake
-
-<br/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DhineshPonnarasan/DhineshPonnarasan/output/github-contribution-grid-snake-dark.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/DhineshPonnarasan/DhineshPonnarasan/output/github-contribution-grid-snake.svg">
-</picture>
-
----
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:006400&height=120&section=footer"/>
-</p>
-
-<p align="center">
-Built and maintained by <b>Dhinesh Ponnarasan</b>
-</p>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
